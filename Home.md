@@ -48,3 +48,9 @@ Pacote 01 – Referente ao REC02 e REC01; Pacote 02 – Referente ao REC03; Paco
 BackEnd: Java, Spring Boot, JPA, Rest API Ide - Spring Tool Switch PostMan Front End: Angular, TypeScript, Html, CSS e BootsTrap; Ide: VSCode
 
 Banco de Dados: PostgreeSQL
+
+
+[Diagrama C4:]
+
+![MicrosoftTeams-image (1)](https://github.com/joaonickler/Portifolio/assets/90014083/b6fa07be-1659-47bd-b9f4-e04bf5bc1e46)
+
